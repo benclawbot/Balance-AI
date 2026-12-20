@@ -1,6 +1,6 @@
 # Balance AI 
 
-![Balance AI hero banner](assets/images/balance_ai_hero_banner.png)
+![Balance AI hero banner](assets/project-house-research-hero.webp)
 
 Balance AI is a life-balance app for assessing eight life dimensions, tracking historical updates, visualizing a multi-color life wheel, and turning those updates into contextual AI-powered recommendations and growth actions.
 
